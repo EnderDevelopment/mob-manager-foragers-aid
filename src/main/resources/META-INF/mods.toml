@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="villagerworkers"
+version="1.0.0"
+displayName="Villager Workers"
+description='''Capture and carry villagers, baby villagers and farm animals. Assign jobs (miner, lumberjack, farmer) with contract tools, make them work, and hit them to speed them up. Workers deposit their loot in nearby chests.'''
+
+[[dependencies.villagerworkers]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.villagerworkers]]
+modId="forge"
+type="required"
+versionRange="[61,)"
+ordering="AFTER"
+side="BOTH"
